@@ -11,7 +11,10 @@
     backgroundMusic.volume=0.55;
     backgroundMusic.play().catch(()=>{musicStarted=false});
   }
-  document.addEventListener("pointerdown",startBackgroundMusic,{once:true});
+  document.addEventListener("pointerdown",event=>{
+    if(event.target instanceof Element&&event.target.closest("#musicToggle"))return;
+    startBackgroundMusic();
+  });
 
   function skyDecor(){
     const sky=$(".sky-decor");
