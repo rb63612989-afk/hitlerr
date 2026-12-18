@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#bfe4ff">
+  <title>Hitlerr, Please Don't Be Mad!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@600;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/main.css">
+  <link rel="stylesheet" href="./css/animations.css">
+  <link rel="stylesheet" href="./css/responsive.css">
+</head>
+<body class="brother-theme">
+  <div id="loading" class="loading" role="status"><div class="alarm-loader">🚨</div><p>Dispatching the Hitlerr peace team...</p></div>
+  <div class="sky-decor" aria-hidden="true"></div>
+  <div class="top-controls">
+    <button id="randomFact" class="round-control" title="Random cute fact">❓</button>
+    <button id="musicToggle" class="round-control" title="Music">♫</button>
+    <button id="muteToggle" class="round-control" title="Mute voice">🔊</button>
+  </div>
+  <button id="secretStar" class="secret-star" aria-label="Open secret star">★</button>
+  <nav class="chapter-nav" aria-label="Story chapters"></nav>
+
+  <main id="story">
+    <section class="chapter active" id="chapter-1" data-chapter="1">
+      <div class="cloud cloud-a"></div><div class="cloud cloud-b"></div><div class="bird">⌁</div>
+      <div class="emergency-card">
+        <p class="eyebrow">CHAPTER ONE</p>
+        <div class="alarm">🚨 BREAKING NEWS! 🚨</div>
+        <h1>AN IMPORTANT ANNOUNCEMENT!</h1>
+        <p>Your cute little problem has made a mistake and is now requesting forgiveness.</p>
+        <div class="blue-teddy character">🐻<span class="blue-bow">🎀</span></div>
+        <div class="button-row">
+          <button class="primary" data-action="what">WHAT HAPPENED? 😭</button>
+          <button class="secondary" data-action="no">NOT MY PROBLEM. 😎</button>
+        </div>
+        <p id="chapter1Response" class="reaction" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="chapter" id="chapter-2" data-chapter="2">
+      <div class="chapter-copy">
+        <p class="eyebrow">CHAPTER TWO</p>
+        <h2>Department of Princess Relations</h2>
+        <div class="official-teddy">
+          <div class="character blue-teddy">🐻</div>
+          <div class="board">PLEASE FORGIVE ME, MY PRINCESS!</div>
+        </div>
+        <div class="stamp">APPROVED-ish</div>
+        <p>Your cute little problem has officially decided to apologise.</p>
+        <button id="viewApology" class="primary">VIEW APOLOGY</button>
+        <p id="apologyResponse" class="reaction" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="chapter" id="chapter-3" data-chapter="3">
+      <div class="chapter-copy">
+        <p class="eyebrow">CHAPTER THREE</p>
+        <h2>The Tiny Drama Investigation</h2>
+        <div class="drama-stage">
+          <div class="bunny-detective">🐰<span>TOP SECRET BUNNY DETECTIVE</span></div>
+          <div class="evidence-card">
+            <h3>IMPORTANT EVIDENCE</h3>
+            <p>Hitlerr's cute side: 100%</p>
+            <p>Psycho sister's nonsense: 500%</p>
+            <p>Our friendship: unbreakable, unfortunately.</p>
+          </div>
+        </div>
+        <h3>WHO IS MOST DRAMATIC TODAY?</h3>
+        <div class="button-row">
+          <button class="primary" data-plea="hitlerr">HITLERR 😎</button>
+          <button class="secondary" data-plea="problem">THE CUTE LITTLE PROBLEM 🥺</button>
+          <button class="primary" data-plea="both">BOTH, OF COURSE 😂</button>
+        </div>
+        <p id="courtVerdict" class="reaction" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="chapter" id="chapter-4" data-chapter="4">
+      <div class="chapter-copy wide">
+        <p class="eyebrow">CHAPTER FOUR</p>
+        <h2>5 Reasons You Can't Get Rid of Me</h2>
+        <div id="reasonClouds" class="cloud-reasons"></div>
+        <p id="cloudUnlock" class="unlock" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="chapter" id="chapter-5" data-chapter="5">
+      <div class="chapter-copy">
+        <p class="eyebrow">CHAPTER FIVE</p>
+        <h2>Application for Hitlerr's Forgiveness</h2>
+        <form id="forgivenessForm" class="official-form">
+          <label>Applicant<input value="Your psycho sister" readonly></label>
+          <label>Reason for application<input value="I messed up" readonly></label>
+          <fieldset><legend>Compensation offered</legend>
+            <label><input type="checkbox" checked> One chocolate</label>
+            <label><input type="checkbox" checked> One treat</label>
+            <label><input type="checkbox" checked> Unlimited psycho-sister support</label>
+            <label><input type="checkbox"> Temporary suspension of annoying behaviour</label>
+          </fieldset>
+          <button class="primary" type="submit">SUBMIT APPLICATION</button>
+        </form>
+        <div id="applicationResult" class="application-result" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="chapter" id="chapter-6" data-chapter="6">
+      <div class="chapter-copy">
+        <p class="eyebrow">CHAPTER SIX</p>
+        <h2>MY PRINCESS, THIS LITTLE GUY HAS SOMETHING TO SAY</h2>
+        <button id="voiceTeddy" class="voice-teddy" aria-label="Play voice message"><span class="character">🐻</span></button>
+        <p id="voiceSubtitle" class="subtitle" aria-live="polite">Tap the teddy to hear my message.</p>
+        <button id="replayVoice" class="primary">REPLAY</button>
+        <audio id="teddyVoice" preload="metadata"></audio>
+      </div>
+    </section>
+
+    <section class="chapter" id="chapter-7" data-chapter="7">
+      <div class="chapter-copy">
+        <p class="eyebrow">CHAPTER SEVEN</p>
+        <h2>HITLERR, YOU NEED A HUG</h2>
+        <div class="hug-team"><span class="character hug-bear">🐻</span><span class="character hug-bunny">🐰</span></div>
+        <button id="hugButton" class="hug-button" type="button"><span id="hugProgress" class="hug-progress"></span><span id="hugLabel">PRESS AND HOLD FOR 3 SECONDS</span></button>
+        <img id="hugImage" class="hug-image" src="./assets/photos/hug-for-hitlerr.jpg" alt="A cute hug waiting for you">
+        <p id="hugResponse" class="reaction" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="chapter" id="chapter-8" data-chapter="8">
+      <div class="chapter-copy final-copy">
+        <p class="eyebrow">CHAPTER EIGHT</p>
+        <h2>ONE LAST SURPRISE</h2>
+        <button id="giftBox" class="gift-box" aria-label="Open final gift">🎁</button>
+        <div id="finalSurprise" class="final-surprise" aria-live="polite">
+          <p>OKAY HITLERR, JOKES ASIDE...</p>
+          <p>I know I can be annoying, but you're genuinely important to me. I love being your cute little problem.</p>
+          <h1>I LOVEEEE YOUUU HITLERRRRR! 💙</h1>
+          <p>Don't let this apology make you too proud.</p>
+        </div>
+        <button id="brotherOneMore" class="primary">ONE MORE PRINCESS HUG?</button>
+      </div>
+    </section>
+  </main>
+
+  <div id="factToast" class="fact-toast" role="status" aria-live="polite"></div>
+  <div id="confetti" class="confetti" aria-hidden="true"></div>
+
+  <script src="./js/config.js"></script>
+  <script src="./js/interactions.js"></script>
+  <script src="./js/app.js"></script>
+  <audio id="backgroundMusic" src="./assets/audio/hitlerr-background.mp3" loop preload="auto"></audio>
+</body>
+</html>
