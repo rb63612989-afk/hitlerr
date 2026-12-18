@@ -52,6 +52,17 @@
         <p>Your cute little problem has officially decided to apologise.</p>
         <button id="viewApology" class="primary">VIEW APOLOGY</button>
         <p id="apologyResponse" class="reaction" aria-live="polite"></p>
+        <button id="openLetter" class="letter-envelope" aria-expanded="false">
+          <span class="letter-flap"></span><span class="letter-seal">💙</span>
+          <span class="letter-invite">OPEN MY LETTER 💌</span>
+        </button>
+        <article id="apologyLetter" class="apology-letter" aria-hidden="true">
+          <p>Hey my princess,</p>
+          <p>I know I’ve been silly and made mistakes, and I want to say I’m genuinely sorry. I don’t want to brush off how you feel or make you forgive me before you’re ready.</p>
+          <p>You mean so much to me, Hitlerr, and I love having you in my life. Even when we argue, you’re still my favourite person.</p>
+          <p>I’ll try to listen better, be kinder, and make you smile more (with fewer annoying moments... no promises).</p>
+          <p>Love,<br>Your cute little problem 💙</p>
+        </article>
       </div>
     </section>
 
@@ -110,7 +121,9 @@
       <div class="chapter-copy">
         <p class="eyebrow">CHAPTER SIX</p>
         <h2>MY PRINCESS, THIS LITTLE GUY HAS SOMETHING TO SAY</h2>
-        <button id="voiceTeddy" class="voice-teddy" aria-label="Play voice message"><span class="character">🐻</span></button>
+        <button id="voiceTeddy" class="voice-teddy" aria-label="Play voice message">
+          <span class="voice-character character">🐻</span><span class="voice-cheek left"></span><span class="voice-cheek right"></span>
+        </button>
         <p id="voiceSubtitle" class="subtitle" aria-live="polite">Tap the teddy to hear my message.</p>
         <button id="replayVoice" class="primary">REPLAY</button>
         <audio id="teddyVoice" preload="metadata"></audio>
